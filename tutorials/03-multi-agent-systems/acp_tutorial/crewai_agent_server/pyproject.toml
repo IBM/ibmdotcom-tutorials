@@ -18,5 +18,6 @@ constraint-dependencies = [
     "aiohttp>=3.14.3",         # CVE-2025-69223, CVE-2026-69244 (high)
     "python-multipart>=0.0.31", # CVE-2026-53539 (high), CVE-2026-53540 (low)
     "starlette>=1.3.1",        # CVE-2025-62727, CVE-2026-54283 (high)
+    "uvicorn<0.36",            # acp-sdk uses uvicorn.config.LoopSetupType, removed in 0.36
 ]
 
